@@ -7,7 +7,7 @@ spring:
   application:
     name: greeting-service
 greeting-service:
-  greeting: "Ciao"
+  greeting: "Pronto"
   defaultValue: "Mondo"
 management:
   endpoints:
