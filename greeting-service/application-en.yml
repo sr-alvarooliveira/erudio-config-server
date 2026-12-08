@@ -1,0 +1,20 @@
+server:
+  port: 8080
+spring:
+  cloud:
+    config:
+      enabled: false
+  application:
+    name: greeting-service
+greeting-service:
+  greeting: "Hello"
+  defaultValue: "World"
+management:
+  endpoints:
+    web:
+      exposure:
+        include:
+          - '*'
+  endpoint:
+    health:
+      show-details: always
